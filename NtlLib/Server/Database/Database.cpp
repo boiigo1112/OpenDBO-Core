@@ -6,6 +6,7 @@
 
 #include "NtlLog.h"
 #include <functional>
+#include <algorithm>
 
 std::list<Database*> Database::s_listDatabase;
 volatile bool Database::s_IsQuit = false;

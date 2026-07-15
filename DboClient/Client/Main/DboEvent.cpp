@@ -6,11 +6,11 @@
 
 RWS::CEventId g_EventVirtualServerPacket;	// virutal server packet event
 
-RWS::CEventId g_EventLogInServerConnect;	// LogIn server¿¡ ¿¬°áµÇ¾ú´Ù.
+RWS::CEventId g_EventLogInServerConnect;	// LogIn serverï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Ç¾ï¿½ï¿½ï¿½.
 
-RWS::CEventId g_EventLobbyServerConnect;	// lobby server¿¡ ¿¬°áµÇ¾ú´Ù.
+RWS::CEventId g_EventLobbyServerConnect;	// lobby serverï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Ç¾ï¿½ï¿½ï¿½.
 
-RWS::CEventId g_EventGameServerConnect;		// game server¿¡ ¿¬°áµÇ¾ú´Ù.	
+RWS::CEventId g_EventGameServerConnect;		// game serverï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Ç¾ï¿½ï¿½ï¿½.	
 
 
 RWS::CEventId g_EventLogInStageStateEnter;	// login stage state enter
@@ -24,14 +24,14 @@ RWS::CEventId g_EventCharStageStateEnter;	// character stage state enter
 
 RWS::CEventId g_EventCharStageStateExit;	// character stage state exit
 
-RWS::CEventId g_EventCharMake;				// Character Making °ü·Ã
+RWS::CEventId g_EventCharMake;				// Character Making ï¿½ï¿½ï¿½ï¿½
 
 RWS::CEventId g_EventLoginMessage;			// Login Message
 
 RWS::CEventId g_EventLobbyMessage;			// Lobby Message
 
 
-RWS::CEventId g_EventDebug_for_Developer;	// °³¹ßÀÚ¸¦ À§ÇÑ µð¹ö±ë ¸ðµå ÀÌº¥Æ®
+RWS::CEventId g_EventDebug_for_Developer;	// ï¿½ï¿½ï¿½ï¿½ï¿½Ú¸ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½Ìºï¿½Æ®
 
 RWS::CEventId g_EventLobbyPacketHelper;		// login Packet helper
 
@@ -78,81 +78,79 @@ RWS::CEventId g_EventCalcPopupResult;		// CalcPopup Result
 
 RWS::CEventId g_EventPickedUpHide;			
 
-RWS::CEventId g_EventShop;					// »óÁ¡ ÀÌº¥Æ®
+RWS::CEventId g_EventShop;					// ï¿½ï¿½ï¿½ï¿½ ï¿½Ìºï¿½Æ®
 
-RWS::CEventId g_EventDialog;				// ´ÙÀÌ¾ó·Î±× ÀÌº¥Æ®
+RWS::CEventId g_EventDialog;				// ï¿½ï¿½ï¿½Ì¾ï¿½Î±ï¿½ ï¿½Ìºï¿½Æ®
 
-RWS::CEventId g_EventPostDialog;			// ´ÙÀÌ¾ó·Î±× Æ÷½ºÆ® ÀÌº¥Æ®
+RWS::CEventId g_EventPostDialog;			// ï¿½ï¿½ï¿½Ì¾ï¿½Î±ï¿½ ï¿½ï¿½ï¿½ï¿½Æ® ï¿½Ìºï¿½Æ®
 
-RWS::CEventId g_EventUpdateRP;				// RPº¯È­ÀÌº¥Æ®
+RWS::CEventId g_EventUpdateRP;				// RPï¿½ï¿½È­ï¿½Ìºï¿½Æ®
 
-RWS::CEventId g_EventUpdateRpStock;         // RP Stock º¯È­ ÀÌº¥Æ®
+RWS::CEventId g_EventUpdateRpStock;         // RP Stock ï¿½ï¿½È­ ï¿½Ìºï¿½Æ®
 
-RWS::CEventId g_EventUpdateExp;				// Exp Áõ°¡ ÀÌº¥Æ®.
+RWS::CEventId g_EventUpdateExp;				// Exp ï¿½ï¿½ï¿½ï¿½ ï¿½Ìºï¿½Æ®.
 
-RWS::CEventId g_EventCharObjDelete;			// Ä³¸¯ÅÍ ¼Ò¸ê ÀÌº¥Æ®.
+RWS::CEventId g_EventCharObjDelete;			// Ä³ï¿½ï¿½ï¿½ï¿½ ï¿½Ò¸ï¿½ ï¿½Ìºï¿½Æ®.
 
-RWS::CEventId g_EventSobCreateDropItemInfo;
-
-RWS::CEventId g_EventItemUpgradeResult;		// ¾ÆÀÌÅÛ ¾÷±×·¹ÀÌµå °á°ú
+RWS::CEventId g_EventItemUpgradeResult;		// ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½×·ï¿½ï¿½Ìµï¿½ ï¿½ï¿½ï¿½
 
 RWS::CEventId g_EventItemChangeOptionConfirmation;
 RWS::CEventId g_EventItemChangeOptionResult;
 
-RWS::CEventId g_EventItemChangeBattleAttributeResult;		// ¾ÆÀÌÅÛ ¾÷±×·¹ÀÌµå °á°ú
+RWS::CEventId g_EventItemChangeBattleAttributeResult;		// ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½×·ï¿½ï¿½Ìµï¿½ ï¿½ï¿½ï¿½
 
-RWS::CEventId g_EventRegisterItemUpgrade;	// ¾ÆÀÌÅÛ ¾÷±×·¹ÀÌµå½½·Ô¿¡ µî·Ï( ¸¶¿ì½º ¿À¸¥ÂÊ¹öÆ° )
+RWS::CEventId g_EventRegisterItemUpgrade;	// ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½×·ï¿½ï¿½Ìµå½½ï¿½Ô¿ï¿½ ï¿½ï¿½ï¿½( ï¿½ï¿½ï¿½ì½º ï¿½ï¿½ï¿½ï¿½ï¿½Ê¹ï¿½Æ° )
 
 RWS::CEventId g_EventRegisterItemChangeBattleAttribute;
 
 RWS::CEventId g_EventCharTitleSelectRes;
 RWS::CEventId g_EventCharTitleUpdate;
 
-RWS::CEventId g_EventQuickSlotInfo;			// ÀúÀåµÈ Äü½½·Ô µ¥ÀÌÅÍ Ãâ·Â.
+RWS::CEventId g_EventQuickSlotInfo;			// ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½.
 
-RWS::CEventId g_EventQuickSlotDelNfy;		// ¼­¹ö¿¡¼­ÀÇ Äü½½·Ô »èÁ¦ ¸í·É.
+RWS::CEventId g_EventQuickSlotDelNfy;		// ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½.
 
-RWS::CEventId g_EventNPCDialogOpen;			// NPC°ü·Ã ´ÙÀÌ¾ó·Î±× ¿ÀÇÂ.
+RWS::CEventId g_EventNPCDialogOpen;			// NPCï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½Ì¾ï¿½Î±ï¿½ ï¿½ï¿½ï¿½ï¿½.
 
-RWS::CEventId g_EventEndterWorld;			// ¿ùµåÀÇ ÁøÀÔÀÌ³ª ¼ø°£ÀÌµ¿½Ã
+RWS::CEventId g_EventEndterWorld;			// ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½Ì³ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½Ìµï¿½ï¿½ï¿½
 
-RWS::CEventId g_EventMap;					// ¹Ì´Ï¸Ê, Á¸, ¿ùµå¸Ê ¸Þ¼¼Áö
+RWS::CEventId g_EventMap;					// ï¿½Ì´Ï¸ï¿½, ï¿½ï¿½, ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½Þ¼ï¿½ï¿½ï¿½
 
-RWS::CEventId g_EventUserTrade;				// À¯Àú Æ®·¹ÀÌµå
+RWS::CEventId g_EventUserTrade;				// ï¿½ï¿½ï¿½ï¿½ Æ®ï¿½ï¿½ï¿½Ìµï¿½
 
-RWS::CEventId g_EventServerCharDialog;		// ServerÀÇ ¸í·É¿¡ ÀÇÇÑ ´ëÈ­Ã¢ »ý¼º.
+RWS::CEventId g_EventServerCharDialog;		// Serverï¿½ï¿½ ï¿½ï¿½ï¿½É¿ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½È­Ã¢ ï¿½ï¿½ï¿½ï¿½.
 
-RWS::CEventId g_EventOpenHelpWindow;		// Help Wnd ¿ÀÇÂ°ú µ¿½Ã¿¡ Condition Check Ç¥½Ã
+RWS::CEventId g_EventOpenHelpWindow;		// Help Wnd ï¿½ï¿½ï¿½Â°ï¿½ ï¿½ï¿½ï¿½Ã¿ï¿½ Condition Check Ç¥ï¿½ï¿½
 
 RWS::CEventId g_EventOpenHelpContent;
 
-RWS::CEventId g_EventEnableItemIcon;			// ItemIconÀÇ Enable¿©ºÎ.
-RWS::CEventId g_EventCapsuleLockItem;			// ItemIconÀÇ Lock/Unlock ¿©ºÎ
-RWS::CEventId g_EventCapsuleLockItemWithoutBag; // ItemIconÀÇ Lock/Unlock ¿©ºÎ(°¡¹æ¿¡¼­ ¸µÅ©µÈ ¾ÆÀÌÅÛ¿ë)
+RWS::CEventId g_EventEnableItemIcon;			// ItemIconï¿½ï¿½ Enableï¿½ï¿½ï¿½ï¿½.
+RWS::CEventId g_EventCapsuleLockItem;			// ItemIconï¿½ï¿½ Lock/Unlock ï¿½ï¿½ï¿½ï¿½
+RWS::CEventId g_EventCapsuleLockItemWithoutBag; // ItemIconï¿½ï¿½ Lock/Unlock ï¿½ï¿½ï¿½ï¿½(ï¿½ï¿½ï¿½æ¿¡ï¿½ï¿½ ï¿½ï¿½Å©ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½Û¿ï¿½)
 
-RWS::CEventId g_EventDirectMoveIcon;		// ¾ÆÀÌÄÜÀ» Á÷Á¢ ¿Å±â±â À§ÇÔ.
+RWS::CEventId g_EventDirectMoveIcon;		// ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½Å±ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½.
 
-RWS::CEventId g_EventPrivateShopSelectNfy;	// ¾ÆÀÌÅÛÀ» µî·ÏÇÏ¶ó´Â ³ëÆ¼ÆÄÀÌ
+RWS::CEventId g_EventPrivateShopSelectNfy;	// ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Ï¶ï¿½ï¿½ ï¿½ï¿½Æ¼ï¿½ï¿½ï¿½ï¿½
 
-RWS::CEventId g_EventRegPrivateShopCartItem;	// °³ÀÎ»óÁ¡ Ä«Æ®¿¡ ¾ÆÀÌÅÛÀ» µî·ÏÇÑ´Ù.
+RWS::CEventId g_EventRegPrivateShopCartItem;	// ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ Ä«Æ®ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Ñ´ï¿½.
 
-RWS::CEventId g_EventRegPrivateShopItem;	// °³ÀÎ»óÁ¡¿¡ ÆÇ¸Å¾ÆÀÌÅÛÀ» µî·ÏÇÑ´Ù.
+RWS::CEventId g_EventRegPrivateShopItem;	// ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½Ç¸Å¾ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Ñ´ï¿½.
 
-RWS::CEventId g_EventPrivateShopBusinessStart;			// °³ÀÎ»óÁ¡ ÈïÁ¤À» ½ÃÀÛ
+RWS::CEventId g_EventPrivateShopBusinessStart;			// ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
 
-RWS::CEventId g_EventPrivateShopBusinessFluctuations;	// °³ÀÎ»óÁ¡ ÈïÁ¤ °¡°Ý Á¶Á¤ ½ÃÀÛ
+RWS::CEventId g_EventPrivateShopBusinessFluctuations;	// ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
 
-RWS::CEventId g_EventPrivateShopBusinessCloseWindow;	// °³ÀÎ»óÁ¡ ÈïÁ¤Ã¢ Close
+RWS::CEventId g_EventPrivateShopBusinessCloseWindow;	// ï¿½ï¿½ï¿½Î»ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Ã¢ Close
 
-RWS::CEventId g_EventBackboard;				// Backboard Gui ÀÌº¥Æ®
+RWS::CEventId g_EventBackboard;				// Backboard Gui ï¿½Ìºï¿½Æ®
 
-RWS::CEventId g_EventSummonPet;		// SummonPet UI¸¦ À§ÇÑ ÀÌº¥Æ®
+RWS::CEventId g_EventSummonPet;		// SummonPet UIï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½Ìºï¿½Æ®
 
-RWS::CEventId g_EventOpenSendMail;			// SendMailÀ» ¿¬´Ù.
+RWS::CEventId g_EventOpenSendMail;			// SendMailï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½.
 
-RWS::CEventId g_EventReadingMail;			// ReadMailÀ» ÀÐ´Â ÁßÀÌ´Ù.
+RWS::CEventId g_EventReadingMail;			// ReadMailï¿½ï¿½ ï¿½Ð´ï¿½ ï¿½ï¿½ï¿½Ì´ï¿½.
 
-RWS::CEventId g_EventRegMailAttachItem;		// ¸ÞÀÏ Attach Ã¢¿¡ ¾ÆÀÌÅÛÀ» µî·ÏÇÑ´Ù.
+RWS::CEventId g_EventRegMailAttachItem;		// ï¿½ï¿½ï¿½ï¿½ Attach Ã¢ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Ñ´ï¿½.
 
 RWS::CEventId g_EventRegBindSealingAttachItem;		// Attach bind sealing item (equipment or seal coin)
 
@@ -170,64 +168,64 @@ RWS::CEventId g_EventQuickTeleportMove;
 
 RWS::CEventId g_EventRegAuctionHouseItem;
 
-RWS::CEventId g_EventMailSlotUpdate;		// ¸ÞÀÏ SlotÀÇ ¾÷µ¥ÀÌÆ®
+RWS::CEventId g_EventMailSlotUpdate;		// ï¿½ï¿½ï¿½ï¿½ Slotï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ®
 
-RWS::CEventId g_EventQuestMessage;			// Quest messageÃ¢ °ü·Ã ÀÌº¥Æ®
+RWS::CEventId g_EventQuestMessage;			// Quest messageÃ¢ ï¿½ï¿½ï¿½ï¿½ ï¿½Ìºï¿½Æ®
 
-RWS::CEventId g_EventQuestMessage2;			// Quest message2Ã¢ °ü·Ã ÀÌº¥Æ®
+RWS::CEventId g_EventQuestMessage2;			// Quest message2Ã¢ ï¿½ï¿½ï¿½ï¿½ ï¿½Ìºï¿½Æ®
 
-RWS::CEventId g_EventRpBonusSetup;			// Skill RpBonus Setup UI¸¦ OpenÇÑ´Ù.
+RWS::CEventId g_EventRpBonusSetup;			// Skill RpBonus Setup UIï¿½ï¿½ Openï¿½Ñ´ï¿½.
 
-RWS::CEventId g_EventRpBonusSelect;			// Skill RpBonus¸¦ ¼±ÅÃÇØ¾ß ÇÑ´Ù.
+RWS::CEventId g_EventRpBonusSelect;			// Skill RpBonusï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½Ø¾ï¿½ ï¿½Ñ´ï¿½.
 
-RWS::CEventId g_EventRpBonusAuto;		// Skill RpBonus°¡ Auto·Î »ç¿ëÀÌ µÇ¾ú´Ù.
+RWS::CEventId g_EventRpBonusAuto;		// Skill RpBonusï¿½ï¿½ Autoï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½Ç¾ï¿½ï¿½ï¿½.
 
-RWS::CEventId g_EventTargetStatusRefresh;	// ÇöÀç Å¸°ÙÁ¤º¸Ã¢À» ¸®ÇÁ·¹½¬. ½ºÄ«¿ìÅÍ »ç¿ë½Ã Á¤º¸ÀçÇ¥½Ã µî¿¡ »ç¿ë.
+RWS::CEventId g_EventTargetStatusRefresh;	// ï¿½ï¿½ï¿½ï¿½ Å¸ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ã¢ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½. ï¿½ï¿½Ä«ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ç¥ï¿½ï¿½ ï¿½î¿¡ ï¿½ï¿½ï¿½.
 
-RWS::CEventId g_EventRankBattleRankListRes;	// ·©Å· º¸µåÀÇ ¸®½ºÆ®¸¦ ¹Þ´Â´Ù.
+RWS::CEventId g_EventRankBattleRankListRes;	// ï¿½ï¿½Å· ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Æ®ï¿½ï¿½ ï¿½Þ´Â´ï¿½.
 
-RWS::CEventId g_EventRankBattleRankFindCharacterRes;	// ·©Å· º¸µå¿¡¼­ Ä³¸¯ÅÍ °Ë»ö °á°ú¸¦ ¹Þ´Â´Ù.
+RWS::CEventId g_EventRankBattleRankFindCharacterRes;	// ï¿½ï¿½Å· ï¿½ï¿½ï¿½å¿¡ï¿½ï¿½ Ä³ï¿½ï¿½ï¿½ï¿½ ï¿½Ë»ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½Þ´Â´ï¿½.
 
-RWS::CEventId g_EventRankBattleRankCompareDayRes;	// ·©Å· º¸µå¿¡¼­ ºñ±³³¯Â¥ ¿äÃ» °á°ú¸¦ ¹Þ´Â´Ù.
+RWS::CEventId g_EventRankBattleRankCompareDayRes;	// ï¿½ï¿½Å· ï¿½ï¿½ï¿½å¿¡ï¿½ï¿½ ï¿½ñ±³³ï¿½Â¥ ï¿½ï¿½Ã» ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½Þ´Â´ï¿½.
 
-RWS::CEventId g_EventRankBoardDisable;				// ·©Å© º¸µå¸¦ Disable »óÅÂ·Î ÀüÈ¯ÇÏ¶ó.
+RWS::CEventId g_EventRankBoardDisable;				// ï¿½ï¿½Å© ï¿½ï¿½ï¿½å¸¦ Disable ï¿½ï¿½ï¿½Â·ï¿½ ï¿½ï¿½È¯ï¿½Ï¶ï¿½.
 
-RWS::CEventId g_EventZennyLootingEffect;	// Á¦´Ï¸¦ ÁÖ¿üÀ»¶§ Effect
+RWS::CEventId g_EventZennyLootingEffect;	// ï¿½ï¿½ï¿½Ï¸ï¿½ ï¿½Ö¿ï¿½ï¿½ï¿½ï¿½ï¿½ Effect
 
-RWS::CEventId g_EventItemCreatedEffect;		// ¾ÆÀÌÅÛÀÌ ¹éÀ¸·Î µé¾î¿ÔÀ»¶§ Effect
+RWS::CEventId g_EventItemCreatedEffect;		// ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Effect
 
-RWS::CEventId g_EventSideDialog;				// »çÀÌµå ´ÙÀÌ¾ó·Î±× °ü·Ã
+RWS::CEventId g_EventSideDialog;				// ï¿½ï¿½ï¿½Ìµï¿½ ï¿½ï¿½ï¿½Ì¾ï¿½Î±ï¿½ ï¿½ï¿½ï¿½ï¿½
 
-RWS::CEventId g_EventTMQRecordListRes;		// TMQ ·©Å·ÀÇ ¸®½ºÆ®¸¦ ¹Þ´Â´Ù.
+RWS::CEventId g_EventTMQRecordListRes;		// TMQ ï¿½ï¿½Å·ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Æ®ï¿½ï¿½ ï¿½Þ´Â´ï¿½.
 
-RWS::CEventId g_EventTMQMemberListRes;		// TMQ ·©Å·¿¡¼­ ¼øÀ§ÀÇ ÆÄÆ¼ ¸®½ºÆ®¸¦ ¹Þ´Â´Ù.
+RWS::CEventId g_EventTMQMemberListRes;		// TMQ ï¿½ï¿½Å·ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½Æ¼ ï¿½ï¿½ï¿½ï¿½Æ®ï¿½ï¿½ ï¿½Þ´Â´ï¿½.
 
-RWS::CEventId g_EventBudokaiNews;				// ÃµÇÏÁ¦ÀÏ ¹«µµÈ¸ ¼Ò½ÄÁö UI¸¦ Open, ¶Ç´Â Close ÇÑ´Ù.
+RWS::CEventId g_EventBudokaiNews;				// Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½È¸ ï¿½Ò½ï¿½ï¿½ï¿½ UIï¿½ï¿½ Open, ï¿½Ç´ï¿½ Close ï¿½Ñ´ï¿½.
 RWS::CEventId g_EventBudokaiPrizeWinnerName;	
 
-RWS::CEventId g_EventScriptLinkNotify;		// Script Link Table ÀÌº¥Æ®
+RWS::CEventId g_EventScriptLinkNotify;		// Script Link Table ï¿½Ìºï¿½Æ®
 
-RWS::CEventId g_EventBudokaiTournamentIndividualList;	// ÃµÇÏÁ¦ÀÏ ¹«µµÈ¸ °³ÀÎÅä³Ê¸ÕÆ®
+RWS::CEventId g_EventBudokaiTournamentIndividualList;	// Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½È¸ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¸ï¿½Æ®
 RWS::CEventId g_EventBudokaiTournamentIndividualInfo;	
-RWS::CEventId g_EventBudokaiTournamentTeamList;			// ÃµÇÏÁ¦ÀÏ ¹«µµÈ¸ °³ÀÎÅä³Ê¸ÕÆ®
+RWS::CEventId g_EventBudokaiTournamentTeamList;			// Ãµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½È¸ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê¸ï¿½Æ®
 RWS::CEventId g_EventBudokaiTournamentTeamInfo;	
 
-RWS::CEventId g_EventDiceStart;					// ÁÖ»çÀ§ ¿­±â
+RWS::CEventId g_EventDiceStart;					// ï¿½Ö»ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
 
-RWS::CEventId g_EventDiceResult;				// ÁÖ»çÀ§ ±¼¸° °á°ú
-RWS::CEventId g_EventDiceResultShow;			// ÁÖ»çÀ§ °á°ú¸¦ Ç¥½ÃÇÑ´Ù
+RWS::CEventId g_EventDiceResult;				// ï¿½Ö»ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½
+RWS::CEventId g_EventDiceResultShow;			// ï¿½Ö»ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ Ç¥ï¿½ï¿½ï¿½Ñ´ï¿½
 
-RWS::CEventId g_EventDiceRollReqtoServer;		// ÁÖ»çÀ§¸¦ µ¹¸° °á°ú°ªÀ» ¼­¹ö·Î ¿äÃ»ÇÑ´Ù
+RWS::CEventId g_EventDiceRollReqtoServer;		// ï¿½Ö»ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½Ã»ï¿½Ñ´ï¿½
 
-RWS::CEventId g_EventShopGambleBuyRes;			// °×ºí ¾ÆÀÌÅÛ ±¸ÀÔ °á°ú
-RWS::CEventId g_EventGambleUseEffect;			// °×ºí ¾ÆÀÌÅÛ »ç¿ë ¿¬Ãâ
+RWS::CEventId g_EventShopGambleBuyRes;			// ï¿½×ºï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½
+RWS::CEventId g_EventGambleUseEffect;			// ï¿½×ºï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
 
-RWS::CEventId g_EventPetition;				// À¯Àú ÁøÁ¤ ½Ã½ºÅÛ °ü·Ã ¸Þ¼¼Áö
+RWS::CEventId g_EventPetition;				// ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½Ã½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½Þ¼ï¿½ï¿½ï¿½
 
-RWS::CEventId g_EventTeleportProposalNfy;		///< ÅÚ·¹Æ÷Æ® Á¦¾È ÀÌº¥Æ®
-RWS::CEventId g_EventTeleportConfirmRes;		///< ÅÚ·¹Æ÷Æ® È®Á¤ ¸®ÀýÆ®
+RWS::CEventId g_EventTeleportProposalNfy;		///< ï¿½Ú·ï¿½ï¿½ï¿½Æ® ï¿½ï¿½ï¿½ï¿½ ï¿½Ìºï¿½Æ®
+RWS::CEventId g_EventTeleportConfirmRes;		///< ï¿½Ú·ï¿½ï¿½ï¿½Æ® È®ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Æ®
 
-RWS::CEventId g_EventObserverMenu;					///< GM ¸Þ´º °ü·Ã
+RWS::CEventId g_EventObserverMenu;					///< GM ï¿½Þ´ï¿½ ï¿½ï¿½ï¿½ï¿½
 
 RWS::CEventId g_EventRPCharge;					// RP Charge;
 
@@ -235,10 +233,10 @@ RWS::CEventId g_EventBattleCombatMode;			//
 
 RWS::CEventId g_EventItemIdentifyEffect;
 
-RWS::CEventId g_EventHoipoiMixItemMakeRes;		///< ¾ÆÀÌÅÛ ¸¸µé±â
-RWS::CEventId g_EventHoipoiMixCreateStart;		///< ·¹½ÃÇÇ·Î ¾ÆÀÌÅÛÀ» Å©¸®¿¡ÀÌÆ® ÇÑ´Ù.
+RWS::CEventId g_EventHoipoiMixItemMakeRes;		///< ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½
+RWS::CEventId g_EventHoipoiMixCreateStart;		///< ï¿½ï¿½ï¿½ï¿½ï¿½Ç·ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Å©ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ® ï¿½Ñ´ï¿½.
 
-RWS::CEventId g_EventHintViewClosed;			///< »çÀÌµåºä¸¦ ÇÏ³ª »èÁ¦ÇÑ´Ù.
+RWS::CEventId g_EventHintViewClosed;			///< ï¿½ï¿½ï¿½Ìµï¿½ä¸¦ ï¿½Ï³ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½Ñ´ï¿½.
 
 RWS::CEventId g_EventLoading;
 
@@ -258,11 +256,11 @@ RWS::CEventId g_EventHLShopEventItemAddNfy;
 RWS::CEventId g_EventHLShopEventItemDelNfy;
 RWS::CEventId g_EventHLShopEventItemGiftRes;
 
-RWS::CEventId g_EventOpenBagGui;				///< BagGui open½Ã ¹ß»ý
-RWS::CEventId g_EventOpenScouterBackgroundGui;	///< ScouterBackgroundGui open½Ã ¹ß»ý(use scouter)
+RWS::CEventId g_EventOpenBagGui;				///< BagGui openï¿½ï¿½ ï¿½ß»ï¿½
+RWS::CEventId g_EventOpenScouterBackgroundGui;	///< ScouterBackgroundGui openï¿½ï¿½ ï¿½ß»ï¿½(use scouter)
 
 //------------------------------------------------------
-// PC¹æ °ü·Ã ÀÌº¥Æ®
+// PCï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½Ìºï¿½Æ®
 RWS::CEventId g_EventUpdateNetPy;
 RWS::CEventId g_EventNetMarbleMemberShipNfy;
 

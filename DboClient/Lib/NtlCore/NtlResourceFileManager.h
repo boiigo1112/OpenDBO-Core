@@ -1,3 +1,4 @@
+#include <functional>
 //***********************************************************************************
 //	File		:	NtlResourceFileManager.h
 //	Desc		:	

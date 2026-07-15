@@ -4,7 +4,7 @@
 //
 //	Begin		:	2005-12-19
 //
-//	Copyright	:	¨Ï NTL-Inc Co., Ltd
+//	Copyright	:	ï¿½ï¿½ NTL-Inc Co., Ltd
 //
 //	Author		:	Hyun Woo, Koo   ( zeroera@ntl-inc.com )
 //
@@ -63,14 +63,14 @@ public:
 
 	enum eSTATUS					
 	{
-		STATUS_INIT = 0,			// ÃÊ±â»óÅÂ
-		STATUS_CREATE,				// »ý¼º»óÅÂ
-		STATUS_ACCEPT,				// Accept ´ë±â »óÅÂ
-		STATUS_CONNECT,				// Connect ´ë±â »óÅÂ ( AcceptEx, ConnectEx ¿¡¼­ »ç¿ë )
-		STATUS_ACTIVE,				// È°µ¿»óÅÂ
-		STATUS_CLOSE,				// ´ÝÈù »óÅÂ
-		STATUS_SHUTDOWN,			// Á¾·á »óÅÂ
-		STATUS_DESTROY,				// ¼Ò¸ê »óÅÂ
+		STATUS_INIT = 0,			// ï¿½Ê±ï¿½ï¿½ï¿½ï¿½
+		STATUS_CREATE,				// ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+		STATUS_ACCEPT,				// Accept ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
+		STATUS_CONNECT,				// Connect ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ( AcceptEx, ConnectEx ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ )
+		STATUS_ACTIVE,				// È°ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+		STATUS_CLOSE,				// ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
+		STATUS_SHUTDOWN,			// ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
+		STATUS_DESTROY,				// ï¿½Ò¸ï¿½ ï¿½ï¿½ï¿½ï¿½
 		STATUS_CHANGE_PORT,
 
 		MAX_STATUS
@@ -496,6 +496,16 @@ inline int CNtlConnection::MakeSureCompletedPacket(CNtlNetBuffer* pBuffer, WORD*
 	{
 		NTL_PRINT(1, "ALLOWED PACKET SIZE %d - CUR PACKET SIZE %d, GetHeaderSize %u, wPacketLen %u, GetWorkRemainSize %u, nLinearSize %u\n",
 			GetMaxSendPacketSize(), nPacketSize, GetHeaderSize(), wPacketLen, pBuffer->GetWorkRemainSize(), nLinearSize);
+		{
+			BYTE* pDbg = pBuffer->GetQueueWorkPtr();
+			char szHex[256] = {0};
+			int nDbgLen = pBuffer->GetWorkRemainSize();
+			if (nDbgLen > 32) nDbgLen = 32;
+			int nOff = 0;
+			for (int i = 0; i < nDbgLen; ++i)
+				nOff += sprintf_s(szHex + nOff, sizeof(szHex) - nOff, "%02X ", pDbg[i]);
+			NTL_PRINT(1, "RAW HEADER BYTES [%s] sizeof(STHeaderBase)=%d\n", szHex, (int)sizeof(STHeaderBase));
+		}
 		return NTL_ERR_NET_PACKET_EXCEED_ALLOWED_SIZE;
 	}
 

@@ -1,3 +1,4 @@
+#include <functional>
 #ifndef _NTL_PICKING_H_
 #define _NTL_PICKING_H_
 
